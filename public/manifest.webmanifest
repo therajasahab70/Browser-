@@ -1,0 +1,9 @@
+{
+  "name": "Power Browser 24",
+  "short_name": "Power Browser",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#090d18",
+  "theme_color": "#090d18",
+  "icons": []
+}
